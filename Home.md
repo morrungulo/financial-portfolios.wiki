@@ -12,7 +12,7 @@ This is not the recommend way to deploy this project, but it is up to you!
 
 ```
 $ docker pull mongo
-$ docker run -p 27017:27017 --restart unless-stopped --name mongodb -v data:/data/db -d mongo --bind_ip 0.0.0.0
+$ docker run -p 27017:27017 --restart unless-stopped --name mongodb -v mongodbdata:/data/db -d mongo --bind_ip 0.0.0.0
 ```
 
 ##### Check its status
@@ -44,7 +44,7 @@ $
 
 ## Launch Financial Portfolios docker
 
-**You must have your Alpha Vantage API key ready.**
+**You must have your rapidAPI Alpha Vantage key ready.**
 
 1. Clone the repository
 
